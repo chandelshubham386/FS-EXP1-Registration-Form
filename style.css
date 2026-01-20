@@ -1,0 +1,37 @@
+
+ /* This centers everything on the screen */
+    body {
+      font-family: Arial;
+      background-color: #e8e8f0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    /* This creates the white 'card' look */
+    .form-card {
+      background: white;
+      padding: 30px;
+      border-radius: 30px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.5);
+      width: 300px;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box; /* Keeps padding inside the width */
+    }
+    /* This turns the border red if the input is wrong! */
+    input:invalid {
+      border: 2px solid red;
+    }
+    input[type="submit"] {
+      background-color: #1a1a1a;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
